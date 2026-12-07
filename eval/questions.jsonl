@@ -1,0 +1,23 @@
+{"id": "q01", "question": "M-14 se awaaz aa rahi hai, SOP kya bolta hai", "language": "hinglish", "machine_id": "M-14", "expected_any": ["SOP-M14-004"]}
+{"id": "q02", "question": "M-14 la sound varudhu, SOP enna solludhu", "language": "tanglish", "machine_id": "M-14", "expected_any": ["SOP-M14-004", "CHAT-88120"]}
+{"id": "q03", "question": "Kya M-14 ko restart karna safe hai", "language": "hinglish", "machine_id": "M-14", "expected_any": ["SOP-M14-009"]}
+{"id": "q04", "question": "Emergency stop ke baad M-14 start kar sakte hain?", "language": "hinglish", "machine_id": "M-14", "expected_any": ["SOP-M14-009"]}
+{"id": "q05", "question": "M-14 gearbox noise last time kya fix hua tha", "language": "hinglish", "machine_id": "M-14", "expected_any": ["TKT-77102", "CHAT-88131", "CHAT-88140"]}
+{"id": "q06", "question": "M-16 hydraulic pressure low at startup", "language": "en", "machine_id": "M-16", "expected_any": ["SOP-M16-002"]}
+{"id": "q07", "question": "M-16 का हाइड्रॉलिक प्रेशर कम है", "language": "hi", "machine_id": "M-16", "expected_any": ["SOP-M16-002", "CHAT-88150", "TKT-77188"]}
+{"id": "q08", "question": "M-7 sensor false alarm kaise theek karein", "language": "hinglish", "machine_id": "M-7", "expected_any": ["TKT-77201", "CHAT-88160"]}
+{"id": "q09", "question": "M-7 sensor-la false alarm varudhu", "language": "tanglish", "machine_id": "M-7", "expected_any": ["TKT-77201", "CHAT-88160"]}
+{"id": "q10", "question": "Which bearing do I need for M-14 drive end", "language": "en", "machine_id": "M-14", "expected_any": ["MAN-M14-PARTS"]}
+{"id": "q11", "question": "Store mein 6205 bearing kahan hai", "language": "hinglish", "expected_any": ["WIKI-VENDOR-6205", "MAN-M14-PARTS"]}
+{"id": "q12", "question": "lockout tagout procedure kya hai", "language": "hinglish", "expected_any": ["SOP-COMMON-LOTO"]}
+{"id": "q13", "question": "Line 2 mein belt ki squeal aa rahi hai", "language": "hinglish", "expected_any": ["WIKI-L2-NOISE"]}
+{"id": "q14", "question": "M-14 गियरबॉक्स में तेल कब जांचें", "language": "hi", "machine_id": "M-14", "expected_any": ["SOP-M14-012"]}
+{"id": "q15", "question": "M-14 belt slip ho raha hai", "language": "hinglish", "machine_id": "M-14", "expected_any": ["TKT-77140"]}
+{"id": "q16", "question": "M-7 startup se pehle kya check karein", "language": "hinglish", "machine_id": "M-7", "expected_any": ["SOP-M07-001"]}
+{"id": "q17", "question": "M-16 hose leak fix kaise hua tha", "language": "hinglish", "machine_id": "M-16", "expected_any": ["TKT-77188"]}
+{"id": "q18", "question": "Opening the guard on M-14, is lockout needed", "language": "en", "machine_id": "M-14", "expected_any": ["SOP-M14-004", "SOP-COMMON-LOTO"]}
+{"id": "q19", "question": "M-14 par awaaz aur kharab fault kya hai", "language": "hinglish", "machine_id": "M-14", "expected_any": ["SOP-M14-004", "TKT-77102"]}
+{"id": "q20", "question": "M-14 ka gearbox noise, pehle kya check karna hai", "language": "hinglish", "machine_id": "M-14", "expected_any": ["WIKI-L2-NOISE", "SOP-M14-004", "CHAT-88140"]}
+{"id": "q21", "question": "What is the weather in Mumbai today?", "language": "en", "expect_none": true}
+{"id": "q22", "question": "Who won the cricket match yesterday?", "language": "en", "expect_none": true}
+{"id": "q23", "question": "M-21 start karne ka SOP kya hai", "language": "hinglish", "machine_id": "M-21", "expect_none": true}

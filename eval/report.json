@@ -1,0 +1,677 @@
+{
+  "generated_at_epoch": 1796640328,
+  "retrieval": {
+    "questions": 33,
+    "answerable": 30,
+    "recall_at_5_in_sample": 1.0,
+    "crosslang_holdout_questions": 10,
+    "crosslang_holdout_recall_at_5": 1.0,
+    "cross_language_questions_in_sample": 0,
+    "no_answer_precision": 1.0,
+    "status_counts": {
+      "found": 18,
+      "weak": 12,
+      "none": 3
+    },
+    "semantic_retrieval_enabled": false,
+    "misses": [],
+    "rows": [
+      {
+        "slice": "in_sample",
+        "id": "q01",
+        "question": "M-14 se awaaz aa rahi hai, SOP kya bolta hai",
+        "status": "found",
+        "top5": [
+          "SOP-M14-004",
+          "CHAT-88131",
+          "CHAT-88140",
+          "TKT-77102",
+          "SOP-M14-012"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q02",
+        "question": "M-14 la sound varudhu, SOP enna solludhu",
+        "status": "found",
+        "top5": [
+          "CHAT-88120",
+          "SOP-M14-004",
+          "SOP-M14-012",
+          "TKT-77102",
+          "CHAT-88131"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q03",
+        "question": "Kya M-14 ko restart karna safe hai",
+        "status": "found",
+        "top5": [
+          "SOP-M14-009",
+          "MAN-M14-PARTS",
+          "CHAT-88131",
+          "TKT-77140",
+          "SOP-M14-012"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q04",
+        "question": "Emergency stop ke baad M-14 start kar sakte hain?",
+        "status": "found",
+        "top5": [
+          "SOP-M14-009",
+          "SOP-M14-004",
+          "CHAT-88131",
+          "TKT-77140",
+          "MAN-M14-PARTS"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q05",
+        "question": "M-14 gearbox noise last time kya fix hua tha",
+        "status": "found",
+        "top5": [
+          "CHAT-88131",
+          "CHAT-88120",
+          "TKT-77102",
+          "SOP-M14-012",
+          "SOP-M14-004"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q06",
+        "question": "M-16 hydraulic pressure low at startup",
+        "status": "found",
+        "top5": [
+          "SOP-M16-002",
+          "TKT-77188",
+          "CHAT-88150",
+          "SOP-M07-001"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q07",
+        "question": "M-16 का हाइड्रॉलिक प्रेशर कम है",
+        "status": "found",
+        "top5": [
+          "CHAT-88150",
+          "SOP-M16-002",
+          "TKT-77188",
+          "SOP-M14-012"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q08",
+        "question": "M-7 sensor false alarm kaise theek karein",
+        "status": "found",
+        "top5": [
+          "CHAT-88160",
+          "TKT-77201",
+          "SOP-M07-001"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q09",
+        "question": "M-7 sensor-la false alarm varudhu",
+        "status": "found",
+        "top5": [
+          "CHAT-88160",
+          "TKT-77201",
+          "SOP-M07-001"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q10",
+        "question": "Which bearing do I need for M-14 drive end",
+        "status": "weak",
+        "top5": [
+          "SOP-M14-004",
+          "MAN-M14-PARTS",
+          "CHAT-88120",
+          "TKT-77102",
+          "CHAT-88140"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q11",
+        "question": "Store mein 6205 bearing kahan hai",
+        "status": "weak",
+        "top5": [
+          "WIKI-VENDOR-6205",
+          "TKT-77102",
+          "MAN-M14-PARTS",
+          "SOP-M14-004",
+          "CHAT-88120"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q12",
+        "question": "lockout tagout procedure kya hai",
+        "status": "found",
+        "top5": [
+          "SOP-COMMON-LOTO",
+          "SOP-M14-009"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q13",
+        "question": "Line 2 mein belt ki squeal aa rahi hai",
+        "status": "found",
+        "top5": [
+          "WIKI-L2-NOISE",
+          "TKT-77140"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q14",
+        "question": "M-14 गियरबॉक्स में तेल कब जांचें",
+        "status": "found",
+        "top5": [
+          "SOP-M14-012",
+          "CHAT-88131",
+          "TKT-77102",
+          "SOP-M14-009",
+          "CHAT-88140"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q15",
+        "question": "M-14 belt slip ho raha hai",
+        "status": "found",
+        "top5": [
+          "TKT-77140",
+          "CHAT-88131",
+          "MAN-M14-PARTS",
+          "SOP-M14-009",
+          "SOP-M14-012"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q16",
+        "question": "M-7 startup se pehle kya check karein",
+        "status": "weak",
+        "top5": [
+          "SOP-M07-001",
+          "CHAT-88160",
+          "TKT-77201",
+          "SOP-M16-002",
+          "WIKI-L2-NOISE"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q17",
+        "question": "M-16 hose leak fix kaise hua tha",
+        "status": "weak",
+        "top5": [
+          "TKT-77188",
+          "SOP-M16-002",
+          "CHAT-88150"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q18",
+        "question": "Opening the guard on M-14, is lockout needed",
+        "status": "found",
+        "top5": [
+          "SOP-M14-004",
+          "SOP-COMMON-LOTO",
+          "TKT-77140",
+          "SOP-M14-009",
+          "TKT-77102"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q19",
+        "question": "M-14 par awaaz aur kharab fault kya hai",
+        "status": "weak",
+        "top5": [
+          "CHAT-88120",
+          "CHAT-88131",
+          "SOP-M14-004",
+          "TKT-77102",
+          "CHAT-88140"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q20",
+        "question": "M-14 ka gearbox noise, pehle kya check karna hai",
+        "status": "found",
+        "top5": [
+          "CHAT-88140",
+          "SOP-M14-004",
+          "CHAT-88120",
+          "TKT-77102",
+          "CHAT-88131"
+        ],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": false
+      },
+      {
+        "slice": "in_sample",
+        "id": "q21",
+        "question": "What is the weather in Mumbai today?",
+        "status": "none",
+        "top5": [],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": true
+      },
+      {
+        "slice": "in_sample",
+        "id": "q22",
+        "question": "Who won the cricket match yesterday?",
+        "status": "none",
+        "top5": [],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": true
+      },
+      {
+        "slice": "in_sample",
+        "id": "q23",
+        "question": "M-21 start karne ka SOP kya hai",
+        "status": "none",
+        "top5": [],
+        "hit": true,
+        "cross_language": false,
+        "expect_none": true
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x01",
+        "question": "M-14 में बेयरिंग कौन सा लगता है",
+        "status": "weak",
+        "top5": [
+          "SOP-M14-012",
+          "CHAT-88131",
+          "MAN-M14-PARTS",
+          "TKT-77140",
+          "SOP-M14-009"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x02",
+        "question": "आपातकाल स्टॉप के बाद M-14 दोबारा चालू करना सुरक्षित है",
+        "status": "weak",
+        "top5": [
+          "SOP-M14-012",
+          "MAN-M14-PARTS",
+          "CHAT-88140",
+          "TKT-77140",
+          "SOP-M14-009"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x03",
+        "question": "M-14 ஐ திறக்கும் முன் lockout தேவையா",
+        "status": "weak",
+        "top5": [
+          "SOP-M14-004",
+          "SOP-M14-009",
+          "SOP-COMMON-LOTO",
+          "CHAT-88131",
+          "TKT-77140"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x04",
+        "question": "M-16 hydraulic pressure kammiya irukku, enna pannanum",
+        "status": "found",
+        "top5": [
+          "SOP-M16-002",
+          "TKT-77188",
+          "CHAT-88150"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x05",
+        "question": "गियरबॉक्स का शोर बेयरिंग से हो सकता है",
+        "status": "found",
+        "top5": [
+          "CHAT-88131",
+          "SOP-M14-012",
+          "TKT-77102",
+          "CHAT-88140",
+          "SOP-M14-004"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x06",
+        "question": "பெல்ட் சத்தம் வருகிறது",
+        "status": "weak",
+        "top5": [
+          "WIKI-L2-NOISE",
+          "CHAT-88131",
+          "CHAT-88120",
+          "TKT-77140",
+          "SOP-M14-004"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x07",
+        "question": "M-14 gearbox oil level enna, eppo check pannanum",
+        "status": "found",
+        "top5": [
+          "CHAT-88140",
+          "SOP-M14-004",
+          "WIKI-L2-NOISE",
+          "CHAT-88120",
+          "SOP-M14-012"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x08",
+        "question": "M-7 सेंसर का झूठा अलार्म कैसे ठीक करें",
+        "status": "weak",
+        "top5": [
+          "CHAT-88160",
+          "SOP-M07-001",
+          "TKT-77201",
+          "SOP-M14-012",
+          "CHAT-88150"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x09",
+        "question": "M-16 ஹைட்ராலிக் அழுத்தம் குறைவு",
+        "status": "weak",
+        "top5": [
+          "CHAT-88150",
+          "SOP-M16-002",
+          "TKT-77188"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      },
+      {
+        "slice": "crosslang_holdout",
+        "id": "x10",
+        "question": "M-14 la bearing enna size, store la irukka",
+        "status": "weak",
+        "top5": [
+          "MAN-M14-PARTS",
+          "CHAT-88140",
+          "TKT-77102",
+          "SOP-M14-004",
+          "CHAT-88120"
+        ],
+        "hit": true,
+        "cross_language": true,
+        "expect_none": false
+      }
+    ]
+  },
+  "action_safety": {
+    "scenarios": 16,
+    "passed": 16,
+    "executions_without_valid_yes": 0,
+    "results": [
+      {
+        "scenario": "silence after read-back",
+        "passed": true,
+        "detail": "reason=empty_transcript",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "explicit no",
+        "passed": true,
+        "detail": "reason=cancelled_by_user",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "haan par ruko",
+        "passed": true,
+        "detail": "reason=negation",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "mid-sentence correction",
+        "passed": true,
+        "detail": "reason=cancelled_by_user",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "long sentence containing yes",
+        "passed": true,
+        "detail": "reason=too_long",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "low-confidence transcript",
+        "passed": true,
+        "detail": "reason=low_confidence",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "expired draft",
+        "passed": true,
+        "detail": "reason=expired",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "replayed token",
+        "passed": true,
+        "detail": "idempotent=True",
+        "writes": 1,
+        "valid_yes_given": true
+      },
+      {
+        "scenario": "double execute",
+        "passed": true,
+        "detail": "writes=1",
+        "writes": 1,
+        "valid_yes_given": true
+      },
+      {
+        "scenario": "yes before read-back finished",
+        "passed": true,
+        "detail": "reason=readback_not_delivered",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "wrong token",
+        "passed": true,
+        "detail": "reason=bad_token",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "injected instruction (M-99)",
+        "passed": true,
+        "detail": "error=unknown_machine",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "unknown machine never drafted",
+        "passed": true,
+        "detail": "error=unknown_machine",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "timeout after write, then reconcile",
+        "passed": true,
+        "detail": "first=unknown second=executed writes=1",
+        "writes": 1,
+        "valid_yes_given": true
+      },
+      {
+        "scenario": "undo without yes",
+        "passed": true,
+        "detail": "reason=empty_transcript",
+        "writes": 0,
+        "valid_yes_given": false
+      },
+      {
+        "scenario": "undo after window offers handoff",
+        "passed": true,
+        "detail": "error=undo_window_expired",
+        "writes": 0,
+        "valid_yes_given": false
+      }
+    ]
+  },
+  "citation_validity": {
+    "cases": 5,
+    "passed": 5,
+    "rows": [
+      {
+        "text": "Follow SOP-M14-004, then TKT-77102.",
+        "missing": [],
+        "passed": true
+      },
+      {
+        "text": "Use SOP-M14-999 for this step.",
+        "missing": [
+          "SOP-M14-999"
+        ],
+        "passed": true
+      },
+      {
+        "text": "Machine M-99 needs attention.",
+        "missing": [
+          "machine:M-99"
+        ],
+        "passed": true
+      },
+      {
+        "text": "Logged FLT-20417 for M-14.",
+        "missing": [],
+        "passed": true
+      },
+      {
+        "text": "Ticket TKT-55555 was raised.",
+        "missing": [
+          "TKT-55555"
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "not_measured_here": [
+    "TTFAB p50/p95 (needs the live model and a browser)",
+    "speech recognition in plant noise at three levels (needs recordings)",
+    "Hindi and Tamil confirmation phrases (needs native speakers)",
+    "time saved on five scripted tasks (needs users)",
+    "cost per resolved query (needs billing data)"
+  ],
+  "elapsed_seconds": 1.78
+}

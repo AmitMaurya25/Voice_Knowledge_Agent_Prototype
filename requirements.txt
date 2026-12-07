@@ -1,0 +1,2 @@
+-r requirements-core.txt
+google-genai>=1.0,<3

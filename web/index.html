@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Plant assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conversation">Skip to conversation</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Plant assistant</h1>
+        <p class="muted small" id="site">Connecting to site</p>
+      </div>
+    </div>
+
+    <div class="status" id="status" data-state="connecting" role="status" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="status-text">Connecting</span>
+    </div>
+
+    <dl class="timing" aria-label="Response timing, last measured">
+      <div><dt>Filler</dt><dd id="ttfab-filler" class="mono">&mdash;</dd></div>
+      <div><dt>Answer</dt><dd id="ttfab-answer" class="mono">&mdash;</dd></div>
+      <div><dt>Last tool</dt><dd id="tool-ms" class="mono">&mdash;</dd></div>
+    </dl>
+  </header>
+
+  <main class="panel">
+    <aside class="listen" aria-labelledby="listen-h">
+      <h2 id="listen-h">Listen</h2>
+      <div class="mic-wrap">
+        <button id="mic" class="mic" type="button" aria-pressed="false" aria-label="Start listening">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2Z" fill="currentColor"/>
+          </svg>
+        </button>
+        <p id="mic-hint" class="hint">Tap to start listening. Tap again to stop.</p>
+      </div>
+
+      <div class="field">
+        <label for="language">Language</label>
+        <select id="language"></select>
+      </div>
+
+      <div class="who">
+        <p class="small muted">Signed in as</p>
+        <p id="user-name">&mdash;</p>
+        <p id="user-id" class="mono small muted"></p>
+      </div>
+
+      <form id="text-form" class="text-form" hidden>
+        <label for="text-input">Type instead</label>
+        <div class="row">
+          <input id="text-input" type="text" autocomplete="off" maxlength="500"
+                 placeholder="For example: M-14 noise, SOP?">
+          <button type="submit" class="btn">Send</button>
+        </div>
+      </form>
+    </aside>
+
+    <section class="conversation" id="conversation" aria-labelledby="conv-h">
+      <h2 id="conv-h">Conversation</h2>
+      <ol id="transcript" class="ledger" aria-live="polite" aria-relevant="additions"></ol>
+      <p id="empty" class="empty">Start listening, or type a question. Try: &ldquo;M-14 se awaaz aa rahi hai, SOP kya bolta hai.&rdquo;</p>
+    </section>
+
+    <section class="evidence" aria-labelledby="evidence-h">
+      <h2 id="evidence-h">Sources</h2>
+      <div id="snippets" class="snippets" aria-live="polite"></div>
+
+      <section class="action" aria-labelledby="action-h">
+        <h2 id="action-h">Action</h2>
+        <p id="action-empty" class="muted small">Nothing is waiting for a yes.</p>
+        <article id="action-card" class="action-card" hidden>
+          <p id="read-back" class="read-back"></p>
+          <ol id="rail" class="rail" aria-label="Action steps">
+            <li data-step="draft">Draft</li>
+            <li data-step="readback">Read back</li>
+            <li data-step="yes">Your yes</li>
+            <li data-step="written">Written</li>
+          </ol>
+          <p id="action-meta" class="small muted" aria-live="polite"></p>
+          <button id="cancel-draft" class="btn btn-quiet" type="button">Cancel draft</button>
+        </article>
+      </section>
+
+      <section id="handoff" class="handoff" aria-labelledby="handoff-h" hidden>
+        <h2 id="handoff-h">Handed to a supervisor</h2>
+        <p id="handoff-body"></p>
+      </section>
+    </section>
+
+    <section class="audit" aria-labelledby="audit-h">
+      <h2 id="audit-h">Audit</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Time</th><th scope="col">Step</th><th scope="col">Record</th><th scope="col">Outcome</th><th scope="col">Detail</th></tr>
+          </thead>
+          <tbody id="audit-rows"></tbody>
+        </table>
+      </div>
+      <p id="audit-empty" class="muted small">Every attempt to draft, confirm, undo or hand off appears here.</p>
+    </section>
+  </main>
+
+  <div id="notice-region" class="notices" role="alert" aria-live="assertive"></div>
+
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>

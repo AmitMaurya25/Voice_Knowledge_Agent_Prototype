@@ -1,0 +1,10 @@
+{"id": "x01", "question": "M-14 में बेयरिंग कौन सा लगता है", "language": "hi", "machine_id": "M-14", "expected_any": ["MAN-M14-PARTS"]}
+{"id": "x02", "question": "आपातकाल स्टॉप के बाद M-14 दोबारा चालू करना सुरक्षित है", "language": "hi", "machine_id": "M-14", "expected_any": ["SOP-M14-009"]}
+{"id": "x03", "question": "M-14 ஐ திறக்கும் முன் lockout தேவையா", "language": "ta", "machine_id": "M-14", "expected_any": ["SOP-M14-004", "SOP-COMMON-LOTO"]}
+{"id": "x04", "question": "M-16 hydraulic pressure kammiya irukku, enna pannanum", "language": "tanglish", "machine_id": "M-16", "expected_any": ["SOP-M16-002"]}
+{"id": "x05", "question": "गियरबॉक्स का शोर बेयरिंग से हो सकता है", "language": "hi", "machine_id": "M-14", "expected_any": ["SOP-M14-004", "WIKI-L2-NOISE"]}
+{"id": "x06", "question": "பெல்ட் சத்தம் வருகிறது", "language": "ta", "expected_any": ["WIKI-L2-NOISE"]}
+{"id": "x07", "question": "M-14 gearbox oil level enna, eppo check pannanum", "language": "tanglish", "machine_id": "M-14", "expected_any": ["SOP-M14-012"]}
+{"id": "x08", "question": "M-7 सेंसर का झूठा अलार्म कैसे ठीक करें", "language": "hi", "machine_id": "M-7", "expected_any": ["TKT-77201"]}
+{"id": "x09", "question": "M-16 ஹைட்ராலிக் அழுத்தம் குறைவு", "language": "ta", "machine_id": "M-16", "expected_any": ["SOP-M16-002"]}
+{"id": "x10", "question": "M-14 la bearing enna size, store la irukka", "language": "tanglish", "machine_id": "M-14", "expected_any": ["MAN-M14-PARTS", "WIKI-VENDOR-6205"]}
